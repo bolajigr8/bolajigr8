@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Bolaji 👋
+<h1><img src="images/heading.svg" alt="Hi, I'm Bolaji 👋" width="640"></h1>
 
 **Software Engineer** · 5 years of experience · Open to full-time roles, remote or relocation
 
@@ -13,9 +13,9 @@
 
 ## About me
 
-I work at Golafly, a football travel company, and I founded Micbol Tech, where I build the products below. I have also worked on e-commerce, payments, immigration technology, e-learning and real estate.
+I'm a full-stack engineer. I build the database, the APIs, payments and AI features, and the web and mobile apps people use. I have worked in e-commerce, travel, fintech, real estate, education and concierge booking.
 
-I also teach beginners web development.
+I also founded Micbol Tech, where I build the products below and teach beginners web development.
 
 Most of my work is in private repositories, so the live products and case studies are the best place to see it.
 
@@ -26,13 +26,13 @@ Most of my work is in private repositories, so the live products and case studie
 <td width="50%" valign="top">
 <a href="https://devbolaji-portfolio.micbol.org/projects/readin"><img src="images/readin.png" alt="ReadIn home page"></a>
 <h3>ReadIn</h3>
-<p>An Android reading app that works offline, with its own API, admin dashboard and website. It has 370+ automated tests.</p>
+<p>An Android reading app that works offline, with its own API, admin dashboard and website. It has 100+ registered users and 550+ automated tests.</p>
 <p><a href="https://devbolaji-portfolio.micbol.org/projects/readin">Case study</a> · <a href="https://play.google.com/store/apps/details?id=com.micbol.readin">Google Play</a> · <a href="https://readin.micbol.org">Website</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://devbolaji-portfolio.micbol.org/projects/micbol-tech"><img src="images/micbol-tech.png" alt="Micbol Tech home page"></a>
 <h3>Micbol Tech</h3>
-<p>An online school with mentors, live progress and an AI tutor. Web app, API and mobile app, with 480+ automated tests.</p>
+<p>An online school with mentors, live progress and an AI tutor. Web app, mobile app and an API with 190+ endpoints, and 480+ automated tests.</p>
 <p><a href="https://devbolaji-portfolio.micbol.org/projects/micbol-tech">Case study</a> · <a href="https://learntech.micbol.org">Website</a></p>
 </td>
 </tr>
@@ -46,7 +46,7 @@ Most of my work is in private repositories, so the live products and case studie
 <td width="50%" valign="top">
 <a href="https://devbolaji-portfolio.micbol.org/projects/micbol-projects"><img src="images/micbol-projects.png" alt="Micbol Projects home page"></a>
 <h3>Micbol Projects</h3>
-<p>A site where students buy project materials and datasets, pay online and download them.</p>
+<p>A site where students buy project materials and datasets, pay online and download them. 80+ customers have bought from me.</p>
 <p><a href="https://devbolaji-portfolio.micbol.org/projects/micbol-projects">Case study</a> · <a href="https://mbprojects.vercel.app">Website</a></p>
 </td>
 </tr>
@@ -59,13 +59,13 @@ Most of my work is in private repositories, so the live products and case studie
 <td width="50%" valign="top">
 <a href="https://golafly.com"><img src="images/golafly.png" alt="Golafly home page"></a>
 <h3>Golafly</h3>
-<p>Match tickets, flights, hotels and eSIMs for football fans. I work on it in a four-person team.</p>
+<p>Match tickets, flights, hotels and eSIMs for football fans. I built most of the frontend in a four-person team.</p>
 <p><a href="https://golafly.com">Website</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://www.portiqis.com"><img src="images/portiqis.png" alt="Portiqis home page"></a>
 <h3>Portiqis</h3>
-<p>Helps people prepare Canadian immigration forms. I led the build.</p>
+<p>Helps people prepare Canadian immigration forms. I built it with one other main engineer, including the PayPal checkout and most of the application forms.</p>
 <p><a href="https://www.portiqis.com">Website</a></p>
 </td>
 </tr>
@@ -75,6 +75,7 @@ Most of my work is in private repositories, so the live products and case studie
 
 - **Syncing two offline phones.** In ReadIn, every synced document has a version, so one phone can't silently overwrite the other. [How it works](https://devbolaji-portfolio.micbol.org/projects/readin)
 - **Payments that arrive late or twice.** In Micbol Tech, a late success still gives the student access, and it counts only once. [How it works](https://devbolaji-portfolio.micbol.org/projects/micbol-tech)
+- **AI that suggests something that doesn't exist.** In Micbol Tech, the server checks every AI learning roadmap and asks again if the course isn't real. [How it works](https://devbolaji-portfolio.micbol.org/projects/micbol-tech)
 - **Cutting hours of audio.** In MICBOL Player, I wrote a Kotlin cutter that copies only the part you want, without converting the file. [How it works](https://devbolaji-portfolio.micbol.org/projects/micbol-player)
 
 [See more on my portfolio](https://devbolaji-portfolio.micbol.org/#problems)
